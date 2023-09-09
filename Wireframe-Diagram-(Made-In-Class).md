@@ -12,28 +12,19 @@
 <li>Football Schedule Page - Shows any planned or previous events from the football team.</li>
 </ol>
 <h2>Changes made to convert functions</h2>
-<p><strong>All pages</strong>: Due to screen size limitations a major change for all pages was moving from a dropdown menu selector model to a side hamburger menu (one that expands from a small selection to a larger sub-selection based on a user's choice).</p>
-<p><strong>Academics</strong>: Major change was moving the tab based selection to a dropdown though leaving "Overview" as the default selection. Other change was to change the <em>Plan of Study</em> button to a selection within the aforementioned dropdown menu.</p>
-<p><strong>Plan of Study</strong>: This was a major change all around, as it used to be a simple pdf but (as this would require a download and leaving the app to open) was converted to HTML using a very similar format.</p>
+<p><strong>All pages</strong>: We changed the header to only include the logo, a simple "Millikin University" large logo and a search bar. As well as changing the main links/buttons to be a taskbar that can be opened or closed on the left side of the screen.</p>
+<p><strong>Football Schedule</strong>: Changed how the filtering system as well as initially displayed information looks. By adding buttons that would expand filtering options and cutting clutter, it allows for there to be less redundant information on screen.</p>
 <h2>Pages with items added or removed</h2>
 <ol>
 <li>Homepage
 <ul>
-<li>Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people</li>
+<li>Removed the main buttons found in the header to clear up space for logo and search bar.</li>
 </ul>
 </li>
-<li>Academics
+<li>Football Homepage
 <ul>
-<li>To make it easier to maintain, the tab based menu was removed and replaced with a dropdown selector.</li>
-</ul>
-</li>
-<li>Plan of Study
-<ul>
-<li>The header was added and menu - consider removing header on this page to make it easier to read.</li>
-<li>A button to go back was added to the bottom of the screen.</li>
-<li>Consider adding print button that calls the original pdf version for better printing</li>
+<li>Removed filtering options from showing up on the screen as the page loads in.</li>
 </ul>
 </li>
 </ol>
-<p>No other items were removed from the initial mockup.</p>
 <hr>
