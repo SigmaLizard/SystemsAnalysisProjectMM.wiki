@@ -2,7 +2,7 @@
 <hr>
 <h2>Initial Wireframe Sketch</h2>
 <p>Below is a draft sketch of the UI (wireframe mockup) storyboard for the pages between the Homepage and the Football Season Schedule:</p>
-<p><img src=""></p>
+<p><img src="https://github.com/SigmaLizard/SystemsAnalysisProjectMM/blob/main/millikinmobilewireframeMM.jpg"></p>
 <h2>List of essential functions</h2>
 <p>The essential overall function of the academic and plan of study pages is to allow students to see an overview of the courses within a degree path and describe both the degree paths themselves and the courses.</p>
 <ol>
